@@ -239,6 +239,25 @@ for (let i=0; i < inventory.length; i++) {
 // After adding, write a for loop that logs:
 //   inventory[i].name + " supplied by " + inventory[i].supplier.name
 //   + " (" + inventory[i].supplier.country + ")"
+const suppliers = [
+  { 
+    name: "Tech Supplies Inc.", country: "USA" 
+  },
+  { 
+    name: "Gadget World", country: "Germany" 
+  },
+  { 
+    name: "Fashion Hub", country: "Italy" 
+  },
+  { 
+    name: "Fresh Foods Co.", country: "Canada" 
+  },
+  { 
+    name: "Book Haven", country: "UK" 
+  }
+]
+
+
 
 // ----------------------------------------------------------
 // TASK 8 — Connect the dots: most valuable product
