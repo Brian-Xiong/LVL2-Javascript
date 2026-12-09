@@ -71,7 +71,11 @@ for (let i = 0; i <= products.length; i++) {
 console.log("Total value: $" + totalValue);
 
 // Bug 1 ↓
+// the for loop should be < instead of <= in line 63, because the index will go out of bounds and products[i] will be undefined on the last iteration
 
 // Bug 2 ↓
+// in line 64, products.stock should be products[i].stock because we want to access the stock of the current product in the loop
 
 // Your fix ↓
+// in line 63, change i <= products.length to i < products.length
+// in line 64, change products.stock to products[i].stock
