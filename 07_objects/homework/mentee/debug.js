@@ -44,8 +44,10 @@ for (let i = 0; i < inventory.length; i++) {
 }
 
 // What's wrong ↓
+// the property name is case sensitive.  Therefore in line 43, inventory[i].name and inventory[i].price do not exist
 
 // Your fix ↓
+// in line 43, change inventory[i].name to inventory[i].Name and inventory[i].price to inventory[i].Price
 
 
 // ----------------------------------------------------------
