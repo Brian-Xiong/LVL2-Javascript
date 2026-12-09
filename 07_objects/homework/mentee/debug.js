@@ -21,8 +21,10 @@ const product = {
 console.log(product.Category);
 
 // What's wrong ↓
+// the property name is case sensitive.  Therefore in line 21, product.Category does not exist
 
 // Your fix ↓
+// in line 21, change product.Category to product.category
 
 
 // ----------------------------------------------------------
