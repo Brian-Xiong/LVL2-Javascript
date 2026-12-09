@@ -283,6 +283,21 @@ for (let i=0; i < inventory.length; i++) {
 //        + " | $" + top.price + " × " + top.stock
 //        + " units = $" + (top.price * top.stock)
 
+let topValueIndex = 0;
+
+for (let i =0; i < inventory.length; i++) {
+  const currentValue = inventory[i].price * inventory[i].stock;
+  const topValue = inventory[topValueIndex].price * inventory[topValueIndex].stock;
+  if (currentValue > topValue) {
+    topValueIndex = i;
+  }
+}
+
+const top = inventory[topValueIndex];
+console.log("🏆 Most valuable: " + top.name
+  + " | $" + top.price + " × " + top.stock
+  + " units = $" + (top.price * top.stock));
+
 // ----------------------------------------------------------
 // ⭐ STRETCH GOAL — Category summary report
 // ----------------------------------------------------------
