@@ -257,6 +257,11 @@ const suppliers = [
   }
 ]
 
+for (let i=0; i < inventory.length; i++) {
+  inventory[i].supplier = suppliers[i];
+  console.log(inventory[i].name + " supplied by " + inventory[i].supplier.name
+  + " (" + inventory[i].supplier.country + ")");
+}
 
 
 // ----------------------------------------------------------
