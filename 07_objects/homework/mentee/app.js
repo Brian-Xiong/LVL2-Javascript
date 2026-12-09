@@ -321,3 +321,22 @@ console.log("🏆 Most valuable: " + top.name
 //
 // Hint: declare count, stock, value inside the OUTER loop
 // so they reset automatically on each category iteration.
+
+const categories = ["Electronics", "Clothing", "Food", "Books"];
+
+for (let i = 0; i < categories.length; i++) {
+  let count = 0;
+  let stock = 0;
+  let value = 0;
+  for (let j = 0; j < inventory.length; j++) {
+    if (inventory[j].category === categories[i]) {
+      count++;
+      stock += inventory[j].stock;
+      value += inventory[j].price * inventory[j].stock;
+    }
+  }
+  console.log("--- " + categories[i] + " ---");
+  console.log("Products: " + count);
+  console.log("Total stock: " + stock);
+  console.log("Category value: $" + value);
+}
