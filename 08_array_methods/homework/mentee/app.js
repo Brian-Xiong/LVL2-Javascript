@@ -82,6 +82,11 @@ const orders = [
 //   + " | $" + order.total
 //   + " | " + order.status.toUpperCase()
 
+orders.forEach((order) => {
+  console.log("#" + order.id + " | " + order.customer + " | $" + order.total + " | " + order.status.toUpperCase());
+});
+
+
 // ----------------------------------------------------------
 // TASK 2 — Build receipt strings (map)
 // ----------------------------------------------------------
