@@ -98,6 +98,12 @@ orders.forEach((order) => {
 // Log receipts.length to confirm it matches orders.length.
 // Use forEach on receipts to log each one.
 
+const receipts = orders.map((order) => {
+  return "Order #" + order.id + " — " + order.customer + " — $" + order.total + " (" + order.items + " item(s))";
+});
+
+console.log(receipts.length);
+
 // ----------------------------------------------------------
 // TASK 3 — Build order summary objects (map)
 // ----------------------------------------------------------
