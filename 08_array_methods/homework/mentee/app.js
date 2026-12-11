@@ -130,6 +130,14 @@ console.log(summaries);
 //   "Pending:   " + pendingOrders.length
 //   "Cancelled: " + cancelledOrders.length
 
+const deliveredOrders = orders.filter((order) => order.statues === "delivered");
+const pendingOrders = orders.filter((order) => order.status === "pending");
+const cancelledOrders = orders.filter((order) => order.status === "cancelled");
+
+console.log("Delivered: " + deliveredOrders.length);
+console.log("Pending:   " + pendingOrders.length);
+console.log("Cancelled: " + cancelledOrders.length);
+
 // ----------------------------------------------------------
 // TASK 5 — High value orders (filter + map chained)
 // ----------------------------------------------------------
