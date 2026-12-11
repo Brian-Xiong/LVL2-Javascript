@@ -112,6 +112,11 @@ console.log(receipts.length);
 //   { id: order.id, customer: order.customer, total: order.total }
 //
 // Log summaries.
+const summaries = ordes.map((order) => {
+  return { id: order.id, customer: order.customer, total: order.total };
+});
+
+console.log(summaries);
 
 // ----------------------------------------------------------
 // TASK 4 — Filter by status (filter)
