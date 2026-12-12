@@ -163,6 +163,11 @@ console.log("High value customers: " + highValueCustomers);
 // Log missingOrder.
 // Write a comment: what does find return when nothing matches?
 
+const foundOrder = orders.find((order) => order.id === 1005);
+console.log("Found: " + foundOrder.customer + " — $" + foundOrder.total);
+
+
+
 // ----------------------------------------------------------
 // TASK 7 — Ask questions about the data (some + every)
 // ----------------------------------------------------------
