@@ -112,7 +112,7 @@ console.log(receipts.length);
 //   { id: order.id, customer: order.customer, total: order.total }
 //
 // Log summaries.
-const summaries = ordes.map((order) => {
+const summaries = orders.map((order) => {
   return { id: order.id, customer: order.customer, total: order.total };
 });
 
@@ -130,7 +130,7 @@ console.log(summaries);
 //   "Pending:   " + pendingOrders.length
 //   "Cancelled: " + cancelledOrders.length
 
-const deliveredOrders = orders.filter((order) => order.statues === "delivered");
+const deliveredOrders = orders.filter((order) => order.status === "delivered");
 const pendingOrders = orders.filter((order) => order.status === "pending");
 const cancelledOrders = orders.filter((order) => order.status === "cancelled");
 
@@ -146,6 +146,10 @@ console.log("Cancelled: " + cancelledOrders.length);
 // Store the result in highValueCustomers.
 //
 // Log: "High value customers: " + highValueCustomers
+
+const highValueCustomers = orders.filter((order) => order.total > 100).map((order) => order.customer);
+
+console.log("High value customers: " + highValueCustomers);
 
 // ----------------------------------------------------------
 // TASK 6 — Find a specific order (find)
